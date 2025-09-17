@@ -1,0 +1,12 @@
+Q1: It took me about 1.5-2 hours to complete
+
+Q2: I looked at some files from class a few times just to make sure i was setting up methods/constructors correctly
+
+Q3: N/A
+
+Q4: Just the one about not using some methods we had to create. I orginally wasn't using the getters alot
+until i realized i could use them in the toString.
+
+Q5: I'd rate the difficulty of this qap a 4/10. I never found it that difficult and got through it fairly quickly.
+I'd say half the time it took me to do it was actually spent making sure I was reading what to do with the test files
+correctly. I certainly hope I did and never eneded up screwing it up completely lol.
